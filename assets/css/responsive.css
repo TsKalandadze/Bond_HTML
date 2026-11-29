@@ -87,6 +87,10 @@
     |
     */
 
+    .main-header {
+        padding-bottom: 40px;
+    }
+
     .header-ui {
         gap: 24px;
         padding: 24px 0;
@@ -145,6 +149,8 @@
     }
     
     .main-nav ul {
+        position: absolute;
+        z-index: 9999;
         display: block;
         width: 90%;
         padding: 0;
@@ -152,13 +158,13 @@
         font-size: 18px;
         text-align: center;
         list-style: none;
-        position: absolute;
         left: 50%;
         -webkit-transform: translateX(-50%);
         transform: translateX(-50%);
         border-radius: 0 0 36px 36px;
         border: 1px solid #414171;
         box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        
     }
     
     .hamburger:checked ~ .main-nav {
@@ -169,7 +175,7 @@
     .main-nav ul li {
         margin: 0;
         padding: 24px 40px;
-        background: rgb(25, 25, 60);  
+        background: rgb(25, 25, 60); 
     }
 
     .main-nav ul li:first-child {
@@ -177,20 +183,8 @@
     }
 
     .main-nav ul li:last-child {
+        padding-bottom: 36px;
         border-radius: 0 0 36px 36px;
-    }
-
-    /*
-    |---------------------------------------------------------
-    | Main Header                                      1024PX
-    |---------------------------------------------------------
-    |
-    */
-
-    .main-header-bg-circle-2 {
-        display: block;
-        left: 50%;
-        transform: translateX(-50%);
     }
 
     /*
@@ -218,7 +212,9 @@
     }
     
     .hero-ui-img {
-        display: none;
+        width: 200px;
+        height: 200px;
+        margin: 0 auto;
     }
 
     /*
