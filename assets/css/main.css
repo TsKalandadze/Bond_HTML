@@ -121,10 +121,11 @@
 .main-nav ul li a {
     color: #fff;
     text-decoration: none;
+    transition: color 0.3s ease;
 }
 
 .main-nav ul li a:hover {
-    text-decoration: underline;
+    color: #e1e6ff;
 }
 
 /* Header Button */

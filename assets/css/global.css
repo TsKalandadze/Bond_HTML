@@ -104,23 +104,32 @@ body {
 .btn-main {
     color: #fff;
     text-align: center;
-    
     padding: 14px 18px;
     border-radius: 100px;
     display: flex;
     min-width: 168px;
     align-items: center;
+    text-decoration: none;
     justify-content: center;
     box-sizing: border-box;
     border: 2px solid #F27336;
+    transition: background-color 0.3s ease;
 }
 
 .btn-solid {
     background-color: #F27336;
 }
 
+.btn-solid:hover {
+    background-color: #e66327;
+}
+
 .btn-stroke {
     border: 2px solid #F27336;
+}
+
+.btn-stroke:hover {
+    background-color: #e66327;
 }
 
 /* Shop Logos */
@@ -131,5 +140,11 @@ body {
     height: 32px;
     background-size: 32px;
     background-repeat: no-repeat;
+    transition: filter 0.2s ease;
+    filter: brightness(0) invert(100%);
+}
+
+.shop-logo:hover {
+    filter: unset;
 }
 

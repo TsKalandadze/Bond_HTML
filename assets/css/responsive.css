@@ -163,6 +163,7 @@
         transform: translateX(-50%);
         border-radius: 0 0 36px 36px;
         border: 1px solid #414171;
+        background: rgb(25, 25, 60);
         box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
         
     }
@@ -440,9 +441,23 @@
     */
 
     .home-features-grid {
+        width: 98%;
+        margin: 0 auto;
         overflow-x: scroll;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth; 
         gap: 24px 12px;
-        grid-template-columns: repeat(3, minmax(300px, 1fr)); 
+        padding-bottom: 24px;
+        grid-template-columns: repeat(2, minmax(300px, 1fr)); 
+    }
+
+    .home-features-card-img {
+        width: 32px;
+        height: 32px;
+        aspect-ratio: 1 / 1;
+        background-size: 100%;
+        background-position: center;
+        background-repeat: no-repeat;
     }
 
 }
