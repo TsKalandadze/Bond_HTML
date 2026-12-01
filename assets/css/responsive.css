@@ -88,12 +88,11 @@
     */
 
     .main-header {
-        padding-bottom: 48px;
+        padding-top: 24px;
     }
 
     .header-ui {
         gap: 24px;
-        padding: 24px 0;
     }
 
     .header-ui-logo-img {
@@ -196,7 +195,7 @@
     */
 
     .hero-ui {
-        padding-top: 48px;
+        padding-bottom: 48px;
         grid-template-columns: 1fr;
     }
 

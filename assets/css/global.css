@@ -48,7 +48,7 @@ body {
 }
 
 /* Margins and Padings */
-
+.padd-tb-xs { padding: 80px 0; }
 .padd-t-s { padding-top: 100px; }
 .padd-b-m { padding-bottom: 120px; }
 .padd-tb-m { padding: 100px 0; }
@@ -148,3 +148,22 @@ body {
     filter: unset;
 }
 
+/*
+|---------------------------------------------------------
+| Page Banner                                      1284PX
+|---------------------------------------------------------
+|
+*/
+
+.page-banner-ui {
+    padding: 72px 0;
+}
+
+.page-banner-ui {
+    text-align: center;
+}
+
+.page-banner-h1 {
+    margin: 0;
+    color: #fff;
+}
