@@ -563,9 +563,51 @@
     background-color: #e66327;
 } 
 
+/* Pagination */
+
+.pagination-ui {
+    display: flex;
+    margin-top: 72px;
+    justify-content: center;
+}
+
+.pagination-ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+    list-style: none;
+}
+
+.pagination-li {
+    color: #fff;
+    display: flex;
+    min-width: 32px;
+    min-height: 32px;
+    cursor: pointer;
+    border-radius: 6px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #fff;
+    transition: border 0.3s ease;
+}
+
+.pagination-li.active {
+    border: 1px solid #F27336;
+    background-color: #e66327;
+} 
+
+.pagination-li:hover {
+    border: 1px solid #F27336;
+}
+
+.pagination-li.dots {
+    border: none;
+} 
+
 /*
 |---------------------------------------------------------
-| FAQ                                              1284PX
+| FOOTER                                           1284PX
 |---------------------------------------------------------
 |
 */
