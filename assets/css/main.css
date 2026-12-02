@@ -627,6 +627,65 @@
 
 /*
 |---------------------------------------------------------
+| Blog Details                                     1284PX
+|---------------------------------------------------------
+|
+*/
+
+.blog-details-ui {
+    width: 100%;
+    max-width: 840px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 36px;
+    padding-bottom: 36px;
+    border: 1px solid #2b285f;
+}
+
+.blog-details-img-div {
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    border-bottom: 1px solid #2b285f;
+}
+
+.blog-details-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.blog-details-title-div,
+.blog-details-content {
+    padding: 0 36px;
+    box-sizing: border-box;
+}
+
+.blog-details-title {
+    margin: 36px 0 12px;
+    padding: 0;
+    color: #fff;
+    font-size: 24px;
+    line-height: 36px;
+}
+
+.blog-details-date {
+    font-size: 14px;
+    color: #e3e1ff;
+}
+
+.blog-details-content {
+    margin-top: 24px;
+    border-top: 1px solid #2b285f;
+}
+
+.blog-details-content p {
+    color: #fff;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+/*
+|---------------------------------------------------------
 | FOOTER                                           1284PX
 |---------------------------------------------------------
 |
